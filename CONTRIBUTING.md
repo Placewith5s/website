@@ -12,7 +12,7 @@ Please note we have a code of conduct, please follow it in all your interactions
 ### Formatting
 General
 - Files shouldn't have manual obfuscation (gnioerbgoiwbrogiwrbogir)
-- One liners - 60 characters limit. (applies to everything). Exception: URLs. [Character counter](https://wordcounter.net/character-count)
+- One liners - 60 characters limit. (applies to everything). Exceptions: URLs and parameters from custom classes and functions. [Character counter](https://wordcounter.net/character-count)
 - Unnecessary framework usage that isn't already included won't be accepted
 
 HTML
