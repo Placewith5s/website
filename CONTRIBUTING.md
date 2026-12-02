@@ -21,7 +21,6 @@ HTML
 
 CSS
 - No to super deep selector nestings
-- Properties: Alphabetical order. Exception: "-" properties should come before a
 - No empty newlines (doesn't apply to comments)
 - No semi colon for every ending property of selectors
 - Selector placement: Parent above child (nav rules above a rules)
