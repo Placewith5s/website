@@ -1,5 +1,6 @@
 {
 	"compilerOptions": {
+		"rootDir": "ts",
 		"outDir": "js",
 		"target": "esnext",
 		"module": "esnext",
