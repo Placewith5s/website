@@ -11,8 +11,9 @@ Please note we have a code of conduct, please follow it in all your interactions
 
 ### Formatting
 General
-- Files shouldn't have manual obfuscation (gnioerbgoiwbrogiwrbogir)
-- One liners - 60 characters limit. (applies to everything). Exceptions: URLs and parameters from custom classes and functions. [Character counter](https://wordcounter.net/character-count)
+- No file obfuscation
+- One liners - 60 characters limit. Exceptions: URLs and parameters from custom classes and functions. [Character counter](https://wordcounter.net/character-count)
+- Tab: 4 spaces
 - Unnecessary framework usage that isn't already included won't be accepted
 
 HTML
@@ -31,7 +32,7 @@ CSS
 - One liners on non-grouped selectors with multiple properties - not accepted: a {color: color; display: display}
 
 JavaScript
-- Do not manually edit generated JavaScript files; modify the source (TypeScript) instead
+- Use TypeScript instead
 
 Code comments
 - Explanatory code comments aren't allowed
