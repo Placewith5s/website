@@ -17,7 +17,7 @@ const intersection_observer: IntersectionObserver =
                         }
                     } catch (err) {
                         throw new Error(
-                            `IntersectionObserver entry: ${err}`
+                            `[anim]: IntersectionObserver entry: ${err}`
                         );
                     }
                 }
@@ -30,7 +30,7 @@ const hides: NodeListOf<HTMLElement> =
 
 const check_hides = (): void | never => {
     if (!hides.length) {
-        throw new Error("No hide element!");
+        throw new Error("[anim]: No hide element!");
     }
 };
 

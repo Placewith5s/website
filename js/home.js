@@ -1,18 +1,13 @@
 "use strict";
 class Carousel {
-    #main;
     #items;
     #inner;
     #current_index;
     constructor() {
-        this.#main = document.body.querySelector("main");
-        if (!this.#main) {
-            throw new Error("No main element!");
-        }
-        this.#items = this.#main.querySelectorAll(".carousel-item");
-        this.#inner = this.#main.querySelector(".carousel-inner");
+        this.#items = document.body.querySelectorAll(".carousel-item");
+        this.#inner = document.body.querySelector(".carousel-inner");
         if (!this.#items.length) {
-            throw new Error("No carousel items!");
+            throw new Error("[carousel]: No carousel items!");
         }
         this.#current_index = 0;
         this.#show_next_item();
@@ -20,7 +15,7 @@ class Carousel {
     }
     #check_inner() {
         if (!this.#inner) {
-            throw new Error("No carousel inner element!");
+            throw new Error("[carousel]: No inner element!");
         }
     }
     #show_next_item() {
@@ -32,7 +27,7 @@ class Carousel {
                 (this.#current_index + 1) % total_items;
             this.#items[this.#current_index]?.classList.add("active");
             if (!this.#inner) {
-                throw new Error("No carousel inner element inside show!");
+                throw new Error("[carousel]: No inner element inside show!");
             }
             this.#inner.style.transform = `translateX(-${100 * this.#current_index}%)`;
         }
@@ -53,13 +48,13 @@ const upd_correct_text = (child, opt_title, tro_title, opt_desc, tro_desc) => {
             child.textContent = tro_desc || "Loading...";
             break;
         default:
-            console.warn("No id match for carousel!");
+            console.warn("[carousel]: No id match!");
             break;
     }
 };
 const carousel_result = (opt_title, tro_title, opt_desc, tro_desc) => {
-    document
-        .querySelectorAll("main .carousel-item")
+    document.body
+        .querySelectorAll(".carousel-item")
         .forEach((item) => {
         Array.from(item.children).forEach((child) => {
             if (!child.id)
@@ -73,7 +68,7 @@ const check_meta_tags = (optimize_title, troubleshoot_title, optimize_desc, trou
         !troubleshoot_title ||
         !optimize_desc ||
         !troubleshoot_desc) {
-        throw new Error("No meta title or meta description!");
+        throw new Error("[carousel]: No meta title or meta description!");
     }
 };
 const upd_carousel_title_desc = async () => {
@@ -107,7 +102,7 @@ const upd_carousel_title_desc = async () => {
         carousel_result(optimize_title, troubleshoot_title, optimize_desc, troubleshoot_desc);
     }
     catch (err) {
-        throw new Error(`During carousel update: ${err}`);
+        throw new Error(`[carousel]: ${err}`);
     }
 };
 upd_carousel_title_desc();

@@ -1,25 +1,18 @@
 class Carousel {
-    #main: HTMLElement | null;
     #items: NodeListOf<HTMLDivElement>;
     #inner: HTMLElement | null;
     #current_index: number | undefined;
 
     constructor() {
-        this.#main = document.body.querySelector("main");
-
-        if (!this.#main) {
-            throw new Error("No main element!");
-        }
-
-        this.#items = this.#main.querySelectorAll(
+        this.#items = document.body.querySelectorAll(
             ".carousel-item"
         );
-        this.#inner = this.#main.querySelector(
+        this.#inner = document.body.querySelector(
             ".carousel-inner"
         );
 
         if (!this.#items.length) {
-            throw new Error("No carousel items!");
+            throw new Error("[carousel]: No carousel items!");
         }
 
         this.#current_index = 0;
@@ -29,7 +22,7 @@ class Carousel {
 
     #check_inner(): void | never {
         if (!this.#inner) {
-            throw new Error("No carousel inner element!");
+            throw new Error("[carousel]: No inner element!");
         }
     }
 
@@ -50,7 +43,7 @@ class Carousel {
 
             if (!this.#inner) {
                 throw new Error(
-                    "No carousel inner element inside show!"
+                    "[carousel]: No inner element inside show!"
                 );
             }
 
@@ -80,7 +73,7 @@ const upd_correct_text = (
             child.textContent = tro_desc || "Loading...";
             break;
         default:
-            console.warn("No id match for carousel!");
+            console.warn("[carousel]: No id match!");
             break;
     }
 };
@@ -91,8 +84,8 @@ const carousel_result = (
     opt_desc: string,
     tro_desc: string
 ): void => {
-    document
-        .querySelectorAll("main .carousel-item")
+    document.body
+        .querySelectorAll(".carousel-item")
         .forEach((item) => {
             Array.from(item.children).forEach((child) => {
                 if (!child.id) return;
@@ -120,7 +113,7 @@ const check_meta_tags = (
         !troubleshoot_desc
     ) {
         throw new Error(
-            "No meta title or meta description!"
+            "[carousel]: No meta title or meta description!"
         );
     }
 };
@@ -190,7 +183,7 @@ const upd_carousel_title_desc = async (): Promise<
             troubleshoot_desc as string
         );
     } catch (err) {
-        throw new Error(`During carousel update: ${err}`);
+        throw new Error(`[carousel]: ${err}`);
     }
 };
 
