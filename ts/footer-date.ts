@@ -7,7 +7,7 @@ class Footer_Date {
             document.body.querySelector("footer");
 
         if (!this.#footer) {
-            throw new Error("No footer element!");
+            throw new Error("[footer date]: No footer element!");
         }
 
         this.#year = this.#footer.querySelector("#year");
