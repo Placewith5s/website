@@ -1265,7 +1265,7 @@ HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\PriorityControl</pre
                 </div>
             </div>
             <p class="copyright">
-                © 2024-<span id="year"></span>
+                © 2024-<span id="year">{{ year }}</span>
                 Front-end source code is licensed under the
                 Apache License Version 2.0 license.
                 <span
@@ -1278,7 +1278,10 @@ HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\PriorityControl</pre
 
         <script src="/js/script.js" defer></script>
         <script src="/js/show-hide.js" defer></script>
-        <script src="/js/footer-date.js" defer></script>
+        <script
+            type="module"
+            src="/js/modules/footer-date.mjs">
+        </script>
         <script
             type="module"
             src="/js/modules/search.mjs">

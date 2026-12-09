@@ -5,6 +5,10 @@
 		"target": "esnext",
 		"module": "esnext",
 		"strict": true,
-		"pretty": true
+		"pretty": true,
+		"moduleResolution": "bundler"
+	},
+	"vueCompilerOptions": {
+		"target": 99
 	}
 }
