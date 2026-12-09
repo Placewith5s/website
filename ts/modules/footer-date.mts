@@ -22,5 +22,9 @@ createApp({
             year,
             upd_year
         };
+    },
+
+    render() {
+        return this.year;
     }
 }).mount("#year");
