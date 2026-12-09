@@ -907,7 +907,7 @@
                 </div>
             </div>
             <p class="copyright">
-                © 2023-<span id="year"></span>
+                © 2023-<span id="year">{{ year }}</span>
                 Front-end source code is licensed under the
                 Apache License Version 2.0 license.
                 <span
@@ -919,6 +919,9 @@
         </footer>
 
         <script src="/js/script.js" defer></script>
-        <script src="/js/footer-date.js" defer></script>
+        <script
+            type="module"
+            src="/js/modules/footer-date.mjs">
+        </script>
     </body>
 </html>
