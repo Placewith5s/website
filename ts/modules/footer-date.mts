@@ -23,4 +23,4 @@ createApp({
             upd_year
         };
     }
-}).mount("footer");
+}).mount("#year");
