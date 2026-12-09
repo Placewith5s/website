@@ -1,5 +1,5 @@
 // @ts-ignore
-import {createApp, ref} from "https://cdn.jsdelivr.net/npm/vue@latest/dist/vue.esm-browser.prod.js"
+import {createApp, ref} from "https://cdn.jsdelivr.net/npm/vue@latest/dist/vue.runtime.esm-browser.prod.js"
 
 
 createApp({
