@@ -11,5 +11,5 @@ main section nav.TOC ul {
     align-items: center;
     display: flex;
     flex-direction: column;
-    gap: 3rem
+    gap: 1rem
 }
