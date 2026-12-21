@@ -23,13 +23,15 @@ HTML
 CSS
 - No to super deep selector nestings
 - No empty newlines (doesn't apply to comments)
-- No semi colon for every ending property of selectors
 - Selector placement: Parent above child (nav rules above a rules)
 - When grouping selectors, every new selector should be exactly 1 newline
 - Selector ONLY inside main should start with main (main section). Exceptions: classes or ID selectors
 - Selector should NEVER be body. Exception: body as the ONLY selector (body)
 - One liners on grouped selectors - not accepted
 - One liners on non-grouped selectors with multiple properties - not accepted: a {color: color; display: display}
+
+#### Not Forced
+- No semi colon for every ending property of selectors
 
 JavaScript
 - Use TypeScript instead
