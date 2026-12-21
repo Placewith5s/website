@@ -2,9 +2,6 @@ main section {
     border: solid var(--accent);
     border-radius: 0.5rem
 }
-main section:not(:last-child) {
-    margin-bottom: 20rem !important
-}
 main section h2#toc-heading {text-align: center}
 main section nav.TOC,
 main section nav.TOC ul {
