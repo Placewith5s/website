@@ -6,6 +6,7 @@
 		"module": "esnext",
 		"strict": true,
 		"pretty": true,
+		"noFallthroughCasesInSwitch": true,
 		"moduleResolution": "bundler"
 	},
 	"vueCompilerOptions": {
