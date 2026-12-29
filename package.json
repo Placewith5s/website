@@ -1,9 +1,7 @@
 {
   "dependencies": {
-    "typescript": "^5.9.3"
-  },
-  "devDependencies": {
-    "stylelint": "^17.16.0",
-    "stylelint-order": "^8.1.2"
+    "stylelint": "^18.3.0",
+    "stylelint-order": "^9.0.0",
+    "typescript": "^7.1.2"
   }
 }
